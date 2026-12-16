@@ -17,3 +17,13 @@ firstweekday = 0
 default_calendar = MyCalendar
 highlight_event_days = True
 show_all_days = True
+timedelta = 7d
+
+[keybindings]
+down = down,t
+up = up,s
+left = left,c
+right = right,r
+today = a
+external_edit = e
+export = ctrl e
