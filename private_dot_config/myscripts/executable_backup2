@@ -7,7 +7,6 @@ declare -a folders=(
     "Musique"
     "Images"
     "Vidéos"
-    "Notes"
     ".ssh"
 )
 

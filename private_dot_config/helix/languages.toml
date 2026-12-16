@@ -14,3 +14,40 @@ command = "rust-analyzer"
 
 [language-server.rust-analyzer.config.check]
 command = "clippy"
+
+[language-server.clangd]
+command = "clangd"
+args = ["--clang-tidy", "-j=5", "--malloc-trim"]
+
+[[language]]
+name = "c"
+language-servers = [
+  "clangd",
+  { name = "efm", only-features = [
+    "diagnostics",
+  ] }, # gcc, clang-analyzer and cppcheck lints
+]
+file-types = ["c", "h"]
+auto-format = true
+
+[[language]]
+name = "cpp"
+language-servers = [
+  "clangd",
+  { name = "efm", only-features = [
+    "diagnostics",
+  ] }, # clang-analyzer and cppcheck lints
+]
+file-types = [
+  "cc",
+  "ccm",
+  "cxx",
+  "cxxm",
+  "c++",
+  "c++m",
+  "cpp",
+  "cppm",
+  "hxx",
+  "hpp",
+]
+auto-format = true

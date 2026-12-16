@@ -102,8 +102,16 @@
   services.gvfs.enable = true;
   services.blueman.enable = true;
   services.gnome.gcr-ssh-agent.enable = false;
-  services.netbird.clients.wt0.port = 51821;
   services.resolved.enable = true;
+  services.netbird = {
+    useRoutingFeatures = "both";
+
+    clients.wt0 = {
+      autoStart = true;
+      hardened = false;
+      port = 51821;
+    };
+  };
   # services.syncthing = {
   #   enable = true;
   #   systemService = false;
@@ -165,7 +173,6 @@
      papers
      showtime
      gnome-disk-utility
-     keepassxc
      localsend
      xournalpp
      libreoffice
@@ -179,6 +186,8 @@
      trashy
      pass
      fastfetch
+     khal
+     pimsync
      ngit.packages.${stdenv.hostPlatform.system}.default
      trashguard.packages.${stdenv.hostPlatform.system}.default
 

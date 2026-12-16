@@ -1,0 +1,19 @@
+[calendars]
+[[radicale]]
+path = ~/Calendars/*
+type = discover
+
+[locale]
+local_timezone = Europe/Brussels
+default_timezone = Europe/Brussels
+timeformat = %H:%M
+dateformat = %d/%m/%Y
+longdateformat = %d/%m/%Y
+datetimeformat = %d/%m/%Y %H:%M
+longdatetimeformat = %d/%m/%Y %H:%M
+firstweekday = 0
+
+[default]
+default_calendar = MyCalendar
+highlight_event_days = True
+show_all_days = True
