@@ -112,11 +112,11 @@
       port = 51821;
     };
   };
-  # services.syncthing = {
-  #   enable = true;
-  #   systemService = false;
-  # };
-  # systemd.targets.multi-user.wants = [ "syncthing@adrien.service" ];
+  services.syncthing = {
+    enable = true;
+    systemService = false;
+  };
+  systemd.targets.multi-user.wants = [ "syncthing@adrien.service" ];
 
   programs.niri.enable = true;
   programs.fish.enable = true;
