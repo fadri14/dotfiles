@@ -27,3 +27,4 @@ right = right,r
 today = a
 external_edit = e
 export = ctrl e
+save = ctrl s
